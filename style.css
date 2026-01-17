@@ -1,0 +1,25 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+img{
+    height: 100%;
+    position: absolute;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+#left{
+    left: 0;
+    position:absolute;
+}
+
+#right{cursor:pointer;}
+
+.static{
+    left:100%; 
+    transform:translateX(100%);
+    position: absolute;}
